@@ -1,0 +1,1 @@
+this is my readme file. for my practice of t0 class of creative problem solving.
